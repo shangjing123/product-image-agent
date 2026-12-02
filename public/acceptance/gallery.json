@@ -1,0 +1,28 @@
+{
+  "id": "acceptance",
+  "status": "done",
+  "ratio": "1:1",
+  "scene": "两种都要",
+  "count": 2,
+  "prompt": "竹纹茶碗，自然光，清新雅致，保留商品外观、竹叶纹理和颜色。",
+  "created": 1796202298000,
+  "source": "/assets/sample-product.png",
+  "images": [
+    {
+      "id": "acceptance-0",
+      "url": "/acceptance/tea-bowl-1.png",
+      "name": "tea-bowl-1.png"
+    },
+    {
+      "id": "acceptance-1",
+      "url": "/acceptance/tea-bowl-2.png",
+      "name": "tea-bowl-2.png"
+    }
+  ],
+  "events": [
+    {
+      "kind": "done",
+      "detail": "已用文件夹中的茶碗照片真实生成：1 张纯商品展示 + 1 张手部交互场景。"
+    }
+  ]
+}
